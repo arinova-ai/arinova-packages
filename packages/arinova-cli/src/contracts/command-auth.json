@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "ee95151fb63a89d8ab67c759665acf313a10a8ec",
+  "sourceCommit": "4979360d3353910f347dee4eb0ebe556dc6953b0",
   "identities": {
     "userApiKey": "ari_ key created by a signed-in user",
     "botToken": "ari_ token scoped to one agent",
