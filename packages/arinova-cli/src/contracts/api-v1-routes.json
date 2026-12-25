@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-10-04T02:21:01+08:00",
+  "generatedAt": "2026-12-25T11:55:16+08:00",
   "sourceRepository": "arinova-chat",
-  "sourceCommit": "4ec801a8616064168a7228094d89653cb0e7dc56",
-  "routeCount": 723,
+  "sourceCommit": "4979360d3353910f347dee4eb0ebe556dc6953b0",
+  "routeCount": 724,
   "routes": [
     {
       "method": "GET",
@@ -178,7 +178,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "POST",
@@ -186,7 +186,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "POST",
@@ -194,7 +194,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "POST",
@@ -202,7 +202,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "GET",
@@ -210,7 +210,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "POST",
@@ -306,7 +306,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "GET",
@@ -314,7 +314,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "PATCH",
@@ -322,7 +322,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/catalog.rs"
     },
     {
       "method": "POST",
@@ -626,7 +626,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -634,7 +634,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -722,7 +722,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -730,7 +730,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "PUT",
@@ -738,7 +738,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -746,7 +746,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -754,7 +754,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "DELETE",
@@ -762,7 +762,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "PATCH",
@@ -770,7 +770,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -778,7 +778,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -786,7 +786,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -794,7 +794,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -802,7 +802,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -810,7 +810,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "DELETE",
@@ -818,7 +818,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -826,7 +826,7 @@
       "auth": "authenticated",
       "requestMode": "multipart-or-json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -834,7 +834,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -842,7 +842,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "DELETE",
@@ -850,7 +850,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -858,7 +858,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -866,7 +866,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "DELETE",
@@ -874,7 +874,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -882,7 +882,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -890,7 +890,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -898,7 +898,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "DELETE",
@@ -906,7 +906,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -914,7 +914,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -922,7 +922,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -930,7 +930,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "DELETE",
@@ -938,7 +938,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -946,7 +946,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "PATCH",
@@ -954,7 +954,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -962,7 +962,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -970,7 +970,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "PATCH",
@@ -978,7 +978,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -986,7 +986,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -994,7 +994,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -1002,7 +1002,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "PUT",
@@ -1010,7 +1010,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -1018,7 +1018,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -1026,7 +1026,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -1034,7 +1034,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -1042,7 +1042,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -1050,7 +1050,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "POST",
@@ -1058,7 +1058,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -1066,7 +1066,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/community/mod.rs"
+      "source": "apps/rust-server/src/routes/community/router.rs"
     },
     {
       "method": "GET",
@@ -4522,7 +4522,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "POST",
@@ -4530,7 +4530,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "POST",
@@ -4538,7 +4538,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "GET",
@@ -4546,7 +4546,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "GET",
@@ -4554,7 +4554,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "DELETE",
@@ -4562,7 +4562,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "POST",
@@ -4570,7 +4570,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "GET",
@@ -4578,7 +4578,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "GET",
@@ -4586,7 +4586,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/packages.rs"
     },
     {
       "method": "POST",
@@ -4594,7 +4594,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/operations.rs"
     },
     {
       "method": "POST",
@@ -4602,7 +4602,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/catalog.rs"
     },
     {
       "method": "DELETE",
@@ -4610,7 +4610,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/catalog.rs"
     },
     {
       "method": "GET",
@@ -4626,7 +4626,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/management.rs"
     },
     {
       "method": "DELETE",
@@ -4634,7 +4634,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/management.rs"
     },
     {
       "method": "PATCH",
@@ -4642,7 +4642,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/management.rs"
     },
     {
       "method": "POST",
@@ -4650,7 +4650,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/management.rs"
     },
     {
       "method": "GET",
@@ -4658,7 +4658,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/operations.rs"
     },
     {
       "method": "GET",
@@ -4666,7 +4666,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/operations.rs"
     },
     {
       "method": "POST",
@@ -4674,7 +4674,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/operations.rs"
     },
     {
       "method": "GET",
@@ -4682,7 +4682,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/catalog.rs"
     },
     {
       "method": "GET",
@@ -4690,7 +4690,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/operations.rs"
     },
     {
       "method": "GET",
@@ -4698,7 +4698,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/management.rs"
     },
     {
       "method": "GET",
@@ -4706,7 +4706,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/catalog.rs"
     },
     {
       "method": "GET",
@@ -4722,7 +4722,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/management.rs"
     },
     {
       "method": "DELETE",
@@ -4730,7 +4730,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/management.rs"
     },
     {
       "method": "PATCH",
@@ -4738,7 +4738,7 @@
       "auth": "authenticated",
       "requestMode": "json",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/management.rs"
     },
     {
       "method": "GET",
@@ -4746,7 +4746,7 @@
       "auth": "authenticated",
       "requestMode": "none",
       "responseMode": "json",
-      "source": "apps/rust-server/src/routes/skills/mod.rs"
+      "source": "apps/rust-server/src/routes/skills/routers/management.rs"
     },
     {
       "method": "GET",
@@ -5249,6 +5249,14 @@
       "path": "/api/v1/themes/{themeId}/status",
       "auth": "authenticated",
       "requestMode": "json",
+      "responseMode": "json",
+      "source": "apps/rust-server/src/routes/themes/mod.rs"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/themes/{themeId}/versions/{bundleId}",
+      "auth": "authenticated",
+      "requestMode": "none",
       "responseMode": "json",
       "source": "apps/rust-server/src/routes/themes/mod.rs"
     },
